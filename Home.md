@@ -466,7 +466,7 @@ Burns emeralds instead of charcoal - magic required.
 
 
 
-<p><strong>Animal husbandry</strong> -64 Iron block, 64 Hay Bales, 64 Golden Apples, 16 Slimeballs
+<p><strong>Animal Husbandry</strong> -64 Iron block, 64 Hay Bales, 64 Golden Apples, 16 Slimeballs
 <pre><code>8 Saddles for 64 White Wool, 64 Leather, 16 Diamonds using 10 Charcoal
 
 1 Diamond Horse Armor for 64 Diamonds using 10 Charcoal
@@ -483,7 +483,7 @@ Burns emeralds instead of charcoal - magic required.
 
 
 
-<p><strong>Carpentry factory</strong> - 384 Paper, 128 Chests, 128 Leather
+<p><strong>Carpentry Factory</strong> - 384 Paper, 128 Chests, 128 Leather
 <pre><code>256 Fences for 12 Chest using 8 Charcoal
 
 24 boats for 8 chests using 8 Charcoal
